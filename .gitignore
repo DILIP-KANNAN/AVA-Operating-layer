@@ -1,0 +1,78 @@
+# ==============================================================================
+# AVA (.gitignore) - Autonomous Voice Assistant for Android
+# ==============================================================================
+
+# Node.js & Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.pnpm-store/
+
+# React Native & Metro
+.metro-health-check*
+.buckd/
+build/
+.expo/
+*.bundle
+*.jsbundle
+android/app/src/main/assets/index.android.bundle
+
+# Android & Gradle
+android/.gradle/
+android/app/build/
+android/build/
+.gradle/
+.gradle-build/
+local.properties
+android/local.properties
+*.apk
+*.aab
+*.ap_
+output.json
+
+# Keystores (keep debug.keystore for team development, exclude release keys)
+*.keystore
+*.jks
+!android/app/debug.keystore
+
+# Native C/C++ compilation artifacts
+*.so.debug
+.cxx/
+android/app/.cxx/
+android/.cxx/
+*.ninja
+*.cmake
+
+# Large ML/LLM Model Files (Downloaded dynamically on-device or pushed via adb)
+*.gguf
+*.bin
+# Whitelist bundled Whisper tiny speech recognition model
+!android/app/src/main/assets/whisper/ggml-tiny.bin
+
+# Fastlane / CI / Test Coverage
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+coverage/
+*.lcov
+.nyc_output/
+
+# Logs & Ephemeral Development Files
+*.log
+scratch/
+scratch_*.txt
+build_output.txt
+plugin_build.txt
+
+# IDE, OS & Editor files
+.idea/
+*.iml
+.vscode/*
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
+*.swp
+*~

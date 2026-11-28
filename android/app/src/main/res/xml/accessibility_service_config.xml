@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  AVA Accessibility Service Configuration (Fixed)
+  Fix 7: Added all required attributes. canRetrieveWindowContent and
+  canPerformGestures must be declared in the static XML on Android 26+.
+  The runtime serviceInfo assignment in onServiceConnected() alone is not
+  sufficient — the system reads this file before granting the service.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/accessibility_service_description"
+    android:accessibilityEventTypes="typeAllMask"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagRetrieveInteractiveWindows|flagRequestFilterKeyEvents|flagReportViewIds|flagIncludeNotImportantViews"
+    android:notificationTimeout="100"
+    android:canRetrieveWindowContent="true"
+    android:canPerformGestures="true"
+    android:canRequestFilterKeyEvents="true"
+    android:settingsActivity="com.ava.MainActivity" />

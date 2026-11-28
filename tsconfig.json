@@ -1,0 +1,22 @@
+{
+  "extends": "@react-native/typescript-config/tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@bubble/*": ["src/bubble/*"],
+      "@voice/*": ["src/voice/*"],
+      "@nlp/*": ["src/nlp/*"],
+      "@actions/*": ["src/actions/*"],
+      "@bridge/*": ["src/bridge/*"],
+      "@screens/*": ["src/screens/*"],
+      "@components/*": ["src/components/*"],
+      "@utils/*": ["src/utils/*"],
+      "@types-ava/*": ["src/types/*"]
+    },
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true
+  },
+  "include": ["src", "index.js", "App.tsx"],
+  "exclude": ["node_modules", "android", "ios"]
+}
