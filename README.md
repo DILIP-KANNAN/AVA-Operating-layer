@@ -218,6 +218,24 @@ AVA's local LLM generates strictly structured tool calls adhering to the followi
 
 ---
 
+## 🌐 Interactive Web Demo (Docker — Single Command)
+
+An interactive web simulator that visually demonstrates AVA's hybrid intelligence architecture (Fast-Path NLP + Deep-Path LLM ReAct loop) with a simulated Android device UI is included. Run it with a single command:
+
+```bash
+docker-compose up --build
+```
+
+Then open **http://localhost:3000** in your browser.
+
+> **Requirements:** [Docker](https://docs.docker.com/get-docker/) must be installed and running. No other dependencies needed.
+
+The demo source lives at [DILIP-KANNAN/AVA-Demo](https://github.com/DILIP-KANNAN/AVA-Demo). The Dockerfile in [`demo/`](demo/) clones and builds it automatically.
+
+To stop: `docker-compose down`
+
+---
+
 ## 📖 In-Depth Documentation
 
 For detailed architectural specifications, performance benchmarks, and development guides:

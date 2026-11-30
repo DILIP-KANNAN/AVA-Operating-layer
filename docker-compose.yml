@@ -1,0 +1,15 @@
+# AVA — One-command Demo Launcher
+# Usage: docker-compose up --build
+# Then open http://localhost:3000
+
+services:
+  ava-demo:
+    build:
+      context: ./demo
+      dockerfile: Dockerfile
+    container_name: ava-demo-site
+    ports:
+      - "3000:80"
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
